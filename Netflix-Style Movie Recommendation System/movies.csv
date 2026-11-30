@@ -1,0 +1,21 @@
+movie_id,title,genre,year
+1,The Matrix,Sci-Fi,1999
+2,Inception,Sci-Fi,2010
+3,Interstellar,Sci-Fi,2014
+4,Arrival,Sci-Fi,2016
+5,Blade Runner 2049,Sci-Fi,2017
+6,Get Out,Horror,2017
+7,Hereditary,Horror,2018
+8,The Conjuring,Horror,2013
+9,A Quiet Place,Horror,2018
+10,La La Land,Romance,2016
+11,Notting Hill,Romance,1999
+12,Before Sunrise,Romance,1995
+13,Crazy Rich Asians,Romance,2018
+14,Spirited Away,Animation,2001
+15,Coco,Animation,2017
+16,Toy Story,Animation,1995
+17,Parasite,Drama,2019
+18,Whiplash,Drama,2014
+19,The Social Network,Drama,2010
+20,Gone Girl,Thriller,2014
